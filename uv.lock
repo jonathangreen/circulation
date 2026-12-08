@@ -3392,14 +3392,14 @@ wheels = [
 
 [[package]]
 name = "python-discovery"
-version = "1.6.1"
+version = "1.9.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "filelock" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0c/57/250bd238b966cece44328235eb85290045d059265fdaf7527a3a958123db/python_discovery-1.6.1.tar.gz", hash = "sha256:cf87d3627dfb4412437fdd5b13eae402607722998d21567993aedbc59b23c15e", size = 84338, upload-time = "2026-09-18T01:31:53.971Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ff/70/524200ff00d059fc41c264af018c275bbd7619ddf01698655acc50e989ee/python_discovery-1.9.10.tar.gz", hash = "sha256:048422aae4cada8777488c9925f653e6831130016fa0809d6e07fa2c87df5dd1", size = 153865, upload-time = "2026-12-04T15:44:02.451Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/7d/e9ffbadfbf89c93848412d04594135c4ae8c1d37d9e053b9c3ed718fabc4/python_discovery-1.6.1-py3-none-any.whl", hash = "sha256:d43fcdef879fe795352bd13ccf8d185ba5a9f86f36cfcd00529f596e737442b3", size = 38664, upload-time = "2026-09-18T01:31:52.448Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/2d/2ad82a254f697b28910aa18f461ad417c900e49d66c057b8cc8fcc72746c/python_discovery-1.9.10-py3-none-any.whl", hash = "sha256:c58a4bdba347a890db32a2d715025aa7445436dddd117614f1199de00a3d04b9", size = 100527, upload-time = "2026-12-04T15:44:01.173Z" },
 ]
 
 [[package]]
@@ -3910,7 +3910,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.1"
+version = "4.67.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -3925,9 +3925,9 @@ dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/63/6e/677274ae411fa13f5c2ea5c633a6abfa0886e949bd2ef53c7e564a0b0b2e/tox-4.67.1.tar.gz", hash = "sha256:a68602f64421b199016127364ee47347b958391d19c2b2e53fe95673a8fe98e9", size = 347211, upload-time = "2026-10-18T07:34:04.348Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/26/240421818344660d304d5d66b2568ebbf9908a41be79a113050d1d393f0e/tox-4.67.19.tar.gz", hash = "sha256:b9e57faab4f49219f65551ceb13e8c2df827b0bd4069e9f9ed6d21b899674106", size = 518803, upload-time = "2026-12-01T22:21:45.717Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/ac/cfba9de0f43b58d199f47c441efd1b670b55c480f3ec18bc1345f752c3d8/tox-4.67.1-py3-none-any.whl", hash = "sha256:23d614cb703e1f7bd39e00c046d4c261b63fb9986e185134c6be2f93531d9726", size = 238078, upload-time = "2026-10-18T07:34:02.728Z" },
+    { url = "https://files.pythonhosted.org/packages/ff/73/b2ae146a350059238a34091dba9a1c1795612a75101386082193a7b3f59d/tox-4.67.19-py3-none-any.whl", hash = "sha256:586fe6dbc9ead1b41b0d650c4e6c69a933bdba789598f65dd9e62bc1343d8f5a", size = 396491, upload-time = "2026-12-01T22:21:44.076Z" },
 ]
 
 [[package]]
